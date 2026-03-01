@@ -1,0 +1,27 @@
+title: "Grégory Titrent | Senior Product Leader"
+description: "Portfolio stratégique de Grégory Titrent : vision produit, transformation digitale et études de cas opérationnelles."
+url: ""
+baseurl: ""
+
+markdown: kramdown
+permalink: pretty
+
+sass_dir: _sass
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+
+exclude:
+  - node_modules
+  - vendor
+  - README.md
+

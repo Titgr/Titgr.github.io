@@ -1,0 +1,36 @@
+- id: editions-tissot
+  company: "Editions Tissot"
+  role: "Senior Product Owner"
+  period: "2024 - Present"
+  headline: "SaaS Ecosystem for HR"
+  summary: "Strategic and operational piloting for the market launch of HR compliance products. Creating a software suite ensuring legal obligations and HR management for SMEs."
+  primary_section_title: "Business Impact"
+  primary_section_body: "Rationalization of technical bricks to simplify existing ecosystem. Capitalization on DSN file processing."
+  secondary_section_title: "Leadership"
+  secondary_section_body: "Management of parallel project groups, agile acculturation, data security focus."
+  icon: "trending_up"
+
+- id: majelice
+  company: "Majelice"
+  role: "Product Manager"
+  period: "2020 - 2021"
+  headline: "Secure Electronic Voting"
+  summary: "Product strategy piloting and organizational transformation to launch a secure SaaS solution for general assemblies and electronic voting during the pandemic."
+  primary_section_title: "Business Impact"
+  primary_section_body: "Achieved CNIL Level 2 certification, opening access to public markets. Transitioned business model from email marketing to SaaS."
+  secondary_section_title: "Tech Scale"
+  secondary_section_body: "Kubernetes infrastructure deployment handling 5,000+ simultaneous voters."
+  icon: "verified_user"
+
+- id: gl-events-exhibitions
+  company: "GL events Exhibitions"
+  role: "Product Manager Transverse"
+  period: "2013 - 2020"
+  headline: "Global Digital Harmonization"
+  summary: "Harmonization of digital ecosystems and workload piloting for 10 French Business Units organizing B2B/B2C trade shows."
+  primary_section_title: "Business Impact"
+  primary_section_body: "Created a \"Single Exhibitor Space\" replacing 100+ disparate platforms. Drastic TCO reduction."
+  secondary_section_title: "Standardization"
+  secondary_section_body: "UX/CX standards definition for 900K visitors & 20K exhibitors/year."
+  icon: "language"
+

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>
+    {% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}
+  </title>
+
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+
+<body class="page">
+  <nav class="site-header">
+    <div class="shell">
+      <div class="site-header__inner">
+        <div>
+          <a href="{{ '/' | relative_url }}" class="site-header__brand">GT.</a>
+        </div>
+        <div class="site-header__nav">
+          <a class="site-header__link"
+            href="{{ '/' | relative_url }}#expertise">Expertise</a>
+          <a class="site-header__link"
+            href="{{ '/' | relative_url }}#impact">Strategic Impact</a>
+          <a class="site-header__link"
+            href="{{ '/' | relative_url }}#certifications">Trust &amp; Skills</a>
+          <a class="btn btn--primary"
+            href="{{ '/' | relative_url }}#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="shell">
+      <div class="site-footer__grid">
+        <div>
+          <h2 class="text-4xl font-bold mb-6">Let's shape the future.</h2>
+          <p class="text-gray-400 text-lg mb-8" style="max-width: 28rem;">
+            Open to discussion for Senior Product Leadership roles or Strategic Consulting missions. Based
+            in Cuvat (74), France.
+          </p>
+          <div class="space-y-4">
+            <a class="flex items-center text-gray-300 hover:text-[var(--accent-gold)] transition-colors"
+              href="mailto:gtitrent@pm.me">
+              <span class="material-symbols-outlined mr-3">mail</span>
+              gtitrent@pm.me
+            </a>
+            <a class="flex items-center text-gray-300 hover:text-[var(--accent-gold)] transition-colors"
+              href="tel:+33603272163">
+              <span class="material-symbols-outlined mr-3">call</span>
+              +33 6 03 27 21 63
+            </a>
+            <a class="flex items-center text-gray-300 hover:text-[var(--accent-gold)] transition-colors"
+              href="#">
+              <span class="material-symbols-outlined mr-3">public</span>
+              www.greg-titrent.com
+            </a>
+          </div>
+        </div>
+        <div class="footer-form">
+          <form class="space-y-4">
+            <div class="footer-form__grid">
+              <div>
+                <label class="field-label" for="first-name">First name</label>
+                <input class="field-input" id="first-name" placeholder="Jane" type="text" />
+              </div>
+              <div>
+                <label class="field-label" for="last-name">Last name</label>
+                <input class="field-input" id="last-name" placeholder="Doe" type="text" />
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="email">Email</label>
+              <input class="field-input" id="email" placeholder="jane@company.com" type="email" />
+            </div>
+            <div>
+              <label class="field-label" for="message">Message</label>
+              <textarea class="field-textarea" id="message" placeholder="Tell me about your project..." rows="4"></textarea>
+            </div>
+            <button
+              class="btn btn--primary"
+              type="button">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2025 Grégory Titrent. All rights reserved.</p>
+        <div class="site-footer__links">
+          <a class="site-footer__link" href="#">LinkedIn</a>
+          <a class="site-footer__link" href="#">Legal Mentions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
+
